@@ -1,2 +1,9 @@
-name: Alice
-age: 20
+music:
+- path: path/to/audio/file.mp3
+  output: path/to/output/file.mp3
+  lyric: path/to/lyrics/file.lrc
+  cover: path/to/cover/image.jpg
+  album: Album Name
+  artist: Artist Name
+  title: Song Title
+
